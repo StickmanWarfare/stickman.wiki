@@ -6,3 +6,4 @@ Welcome to the stickman wiki!
 * [Redux](https://github.com/StickmanWarfare/stickman/wiki/Redux)
 * [Sentry](https://github.com/StickmanWarfare/stickman/wiki/Sentry)
 * [ThreadHandler](https://github.com/StickmanWarfare/stickman/wiki/ThreadHandler)
+* [StickAPI](https://github.com/StickmanWarfare/stickman/wiki/StickAPI)
