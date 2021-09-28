@@ -3,6 +3,8 @@
 ## 1, Summary
 A simple client-side API over communication to the server-side REST API.
 
+Intended to be used together with [ThreadHandler](https://github.com/StickmanWarfare/stickman/wiki/ThreadHandler).
+
 Dependency: [Indy](https://www.indyproject.org/)
 
 ## 2, Requirements
