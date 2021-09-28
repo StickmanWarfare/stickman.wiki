@@ -85,4 +85,18 @@ Returns a string with the array converted to a JSON data structure.
 
 Note: If the array handles `TVariant` items that cannot be converted to strings, the function will raise an Exception.
 
-## 4, Examples
+## 4, Example
+```
+foo := TDynamicArray.Create();  // []
+foo.push(1); // [1]
+foo.push(2); // [1, 2]
+foo.pop(); // [1]
+foo.push(foo.head()); // [1, 1]
+foo.push('a'); // [1, 1, 'a']
+
+foo.freeze();
+foo.push(2); // [1, 1, 'a']
+
+bar := TDynamicArray.Create();  // []
+// foo.push(bar); // ERROR: TDynamicArray is not TVariant
+```
