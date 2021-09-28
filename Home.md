@@ -4,3 +4,4 @@ Welcome to the stickman wiki!
 * [DynamicArray](https://github.com/StickmanWarfare/stickman/wiki/DynamicArray)
 * [MutableObject](https://github.com/StickmanWarfare/stickman/wiki/MutableObject)
 * [Redux](https://github.com/StickmanWarfare/stickman/wiki/Redux)
+* [Sentry](https://github.com/StickmanWarfare/stickman/wiki/Sentry)
