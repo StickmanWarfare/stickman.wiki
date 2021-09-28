@@ -33,7 +33,7 @@ If the `strict` parameter is true and the key does not exist, an error will be r
 Return the number of key:value pairs in the object.
 
 ### 3.6, has
-Returns true if the given value or key exists in the object, return false otherwise.
+Returns true if the given value or key exists in the object, false otherwise.
 
 ### 3.7, keys
 Returns a `TStringArray` with the keys of the object.
@@ -49,13 +49,32 @@ Returns the key of the first value:key pair (in order of adding them) for which 
 Returns nil otherwise, or in case of an empty object.
 
 ### 3.10, isEmpty
+Returns true if the object is empty, false otherwise.
+
 ### 3.11, isFrozen
-### 3.12, isPermafrozen
+Returns true if the object is frozen, false otherwise.
+
+### 3.12, isPermaFrozen
+Returns true if the object is permanently frozen, false otherwise.
+
 ### 3.13, difference
+TODO
+
 ### 3.14, clear
+Removes all key:value pairs from the object, if it's not frozen.
+
 ### 3.15, freeze
+Freezes the object, optionally permanently.
+
 ### 3.16, unFreeze
+Unfreezes the object, if not permanently frozen.
+
 ### 3.17, merge
+Adds key:value pairs from given `MutableObject` items, for keys that do not exist on the object.
+
 ### 3.18, toJSON
+Returns a string with the object converted to a JSON data structure.
+
+Note: If the object handles `TVariant` items that cannot be converted to strings, the function will raise an Exception.
 
 ## 4, Example
