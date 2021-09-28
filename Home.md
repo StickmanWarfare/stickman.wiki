@@ -2,3 +2,4 @@ Welcome to the stickman wiki!
 
 ## Upcoming features:
 * [DynamicArray](https://github.com/StickmanWarfare/stickman/wiki/DynamicArray)
+* [MutableObject](https://github.com/StickmanWarfare/stickman/wiki/MutableObject)
