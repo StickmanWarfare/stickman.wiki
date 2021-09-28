@@ -13,13 +13,41 @@ The `MutableObject` class is an ease-of-use feature that should (more or less) r
 The class can be instanced via a default constructor.
 
 ### 3.2, assign
+Sets the value of an item with the given key, if it exists and the `strict` parameter is false.
+
+Otherwise adds a new key:value pair, if the `strict` parameter is false.
+
+If the `strict` parameter is true and the key does not exist, an error will be raised.
+
 ### 3.3, unset
+Removes a value:key pair from the object, if it exists and the `strict` parameter is false.
+
+If the `strict` parameter is true and the key does not exist, an error will be raised.
+
 ### 3.4, get
+Returns the value of a given key from the object, if it exists and the `strict` parameter is false.
+
+If the `strict` parameter is true and the key does not exist, an error will be raised.
+
 ### 3.5, size
+Return the number of key:value pairs in the object.
+
 ### 3.6, has
+Returns true if the given value or key exists in the object, return false otherwise.
+
 ### 3.7, keys
+Returns a `TStringArray` with the keys of the object.
+
 ### 3.8, find
+Returns the value of the first value:key pair (in order of adding them) for which the given `TComparatorFunction` returns a truthy value.
+
+Returns nil otherwise, or in case of an empty object.
+
 ### 3.9, findKey
+Returns the key of the first value:key pair (in order of adding them) for which the given `TComparatorFunction` returns a truthy value.
+
+Returns nil otherwise, or in case of an empty object.
+
 ### 3.10, isEmpty
 ### 3.11, isFrozen
 ### 3.12, isPermafrozen
