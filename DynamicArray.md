@@ -31,22 +31,58 @@ Returns an element at the specified index.
 Returns nil if the array is empty or in case of an invalid index.
 
 ### 3.6, head
+Returns the first element of the array.
+
+Returns nil if the array is empty.
+
 ### 3.7, tail
+Returns a `TVariantArray` of all items in the array except the head.
+
+Returns nil if the array is empty.
+
 ### 3.8, size
+Returns the length of the array.
+
 ### 3.9, isEmpty
+Returns true if the array is empty, false otherwise.
+
 ### 3.10, isFrozen
-### 3.11, size
-### 3.12, isEmpty
-### 3.13, isFrozen
-### 3.15, isPermaFrozen
-### 3.16, find
-### 3.17, findIndex
-### 3.18, difference
-### 3.19, clear
-### 3.20, map
-### 3.21, merge
-### 3.22, freeze
-### 3.23, unfreeze
-### 3.24, toJSON
+Returns true if the array is frozen, false otherwise.
+
+### 3.11, isPermaFrozen
+Returns true if the array is permanently frozen, false otherwise.
+
+### 3.12, find
+Returns the first element for which the given `TComparatorFunction` returns a truthy value.
+
+Returns nil otherwise, or in case of an empty array.
+
+### 3.13, findIndex
+Returns the index of the first element for which the given `TComparatorFunction` returns a truthy value.
+
+Returns -1 otherwise, or in case of an empty array.
+
+### 3.14, difference
+TODO
+
+### 3.15, clear
+Removes all elements from the array, if it's not frozen.
+
+### 3.16, map
+Applies the given `TMutatorFunction` to each element of the array, if it's not frozen.
+
+### 3.17, merge
+TODO
+
+### 3.18, freeze
+Freezes the array, optionally permanently.
+
+### 3.19, unfreeze
+Unfreezes the array, if it's not permanently frozen.
+
+### 3.20, toJSON
+Returns a string with the array converted to a JSON data structure.
+
+Note: If the array handles `TVariant` items that cannot be converted to strings, the function will raise an Exception.
 
 ## 4, Examples
