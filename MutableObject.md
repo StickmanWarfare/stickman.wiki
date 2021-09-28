@@ -78,3 +78,19 @@ Returns a string with the object converted to a JSON data structure.
 Note: If the object handles `TVariant` items that cannot be converted to strings, the function will raise an Exception.
 
 ## 4, Example
+```
+foo := TMutableObject.Create(); // {}
+foo.assign('bar', 1); // { 'bar': 1 }
+foo.assign('baz', 'a'); // { 'bar': 1, 'baz': 'a' }
+foo.assign('baz', 'b'); // { 'bar': 1, 'baz': 'b' }
+
+foo.freeze();
+foo.assign('baz', 'c'); // { 'bar': 1, 'baz': 'b' }
+
+bar := TMutableObject.Create(); // {}
+bar.assign('xyz', 1); // { 'xyz': 1 }
+foo.unfreeze();
+foo.merge(bar); // { 'bar': 1, 'baz': 'b', 'xyz': 1 }
+
+// foo.assign('bar', bar); // ERROR: TMutableObject is not TVariant
+```
