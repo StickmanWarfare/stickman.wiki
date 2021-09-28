@@ -5,3 +5,4 @@ Welcome to the stickman wiki!
 * [MutableObject](https://github.com/StickmanWarfare/stickman/wiki/MutableObject)
 * [Redux](https://github.com/StickmanWarfare/stickman/wiki/Redux)
 * [Sentry](https://github.com/StickmanWarfare/stickman/wiki/Sentry)
+* [ThreadHandler](https://github.com/StickmanWarfare/stickman/wiki/ThreadHandler)
